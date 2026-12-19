@@ -26,15 +26,22 @@ sky_material = SubResource("ProceduralSkyMaterial_b7tlo")
 [sub_resource type="Environment" id="Environment_8dxyn"]
 background_mode = 2
 sky = SubResource("Sky_ye2ye")
-tonemap_mode = 2
+ambient_light_color = Color(0.8125, 0.48293638, 0.09927085, 1)
+tonemap_mode = 3
 ssr_enabled = true
 ssao_enabled = true
-ssao_radius = 1.5
-ssao_intensity = 0.6
+ssao_radius = 0.7
+ssao_intensity = 20.9
 ssao_power = 32.7849
 ssil_enabled = true
 sdfgi_y_scale = 2
 glow_enabled = true
+glow_normalized = true
+glow_intensity = 1.47
+volumetric_fog_enabled = true
+volumetric_fog_albedo = Color(0.5625, 0.5625, 0.5625, 1)
+volumetric_fog_emission = Color(1, 0.4313832, 0, 1)
+volumetric_fog_emission_energy = 0.5
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_mm2gk"]
 size = Vector3(1.9717, 0.963745, 1.35949)
@@ -118,6 +125,7 @@ environment = SubResource("Environment_8dxyn")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=732001487]
 transform = Transform3D(0.80696, 0.183487, -0.56138, 0, 0.950516, 0.310676, 0.590606, -0.250704, 0.767029, 0, 43.5687, 0)
+light_color = Color(1, 0.3271762, 0.16187495, 1)
 shadow_enabled = true
 directional_shadow_max_distance = 200.0
 
@@ -371,7 +379,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1000)
 shape = SubResource("WorldBoundaryShape3D_ahskd")
 
 [node name="Disc" parent="." unique_id=563750085 instance=ExtResource("6_h0i2b")]
-transform = Transform3D(0.98886913, 0, -0.15207206, 0, 1, 0, 0.15207206, 0, 0.98886913, 14.9441, -0.0354118, -20.2879)
+transform = Transform3D(0.9892588, 0, -0.1490868, 0, 1, 0, 0.1490868, 0, 0.9892588, 14.9441, -0.0354118, -20.2879)
 
 [node name="BobbingPlatform" parent="." unique_id=59272072 instance=ExtResource("7_6bw4t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.456, 0.429488, -21.611)
@@ -399,3 +407,54 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.456, 0.545267, -37.611)
 
 [node name="BobbingPlatform9" parent="." unique_id=1423865197 instance=ExtResource("7_6bw4t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.456, 0.545267, -37.611)
+
+[node name="Lights" type="Node" parent="." unique_id=129374373]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights" unique_id=1466767529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9198122, 2.3713152, -0.059020996)
+light_energy = 14.708
+light_volumetric_fog_energy = 2.525
+omni_range = 5.785986
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Lights" unique_id=207784542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4409533, 2.3713157, -15.372728)
+light_energy = 14.708
+light_volumetric_fog_energy = 2.525
+omni_range = 7.9179044
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="Lights" unique_id=1293407052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.399523, 2.3713148, -3.7396393)
+light_energy = 14.708
+light_volumetric_fog_energy = 2.525
+omni_range = 5.785986
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="Lights" unique_id=1286557619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.37442, 3.646943, -31.490635)
+light_energy = 14.708
+light_volumetric_fog_energy = 2.525
+omni_range = 5.785986
+
+[node name="OmniLight3D7" type="OmniLight3D" parent="Lights" unique_id=1909462174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.579081, 3.6469421, -19.717758)
+light_energy = 14.708
+light_volumetric_fog_energy = 2.525
+omni_range = 9.5548315
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="Lights" unique_id=1092038612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.989439, 6.333695, 11.576611)
+light_energy = 14.708
+light_volumetric_fog_energy = 2.525
+omni_range = 5.785986
+
+[node name="OmniLight3D6" type="OmniLight3D" parent="Lights" unique_id=552618684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6208935, 5.818482, 29.281982)
+light_energy = 14.708
+light_volumetric_fog_energy = 2.525
+omni_range = 14.011181
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Lights" unique_id=1732384823]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 16.646107, 7.2242136, 26.971104)
+light_negative = true
+spot_range = 16.095
+spot_attenuation = -5.3
+spot_angle = 43.971363
