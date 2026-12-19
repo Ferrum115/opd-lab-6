@@ -225,8 +225,8 @@ transform = Transform3D(0.925521, -0.968715, 0, 0.378697, 2.3675, 0, 0, 0, 1, 18
 size = Vector3(7.59973, 0.135742, 10.8715)
 
 [node name="box2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1417364055]
-transform = Transform3D(1, 0, 0, 0, 2.55802, 0, 0, 0, 1, -4.09722, 1.05125, 0)
-size = Vector3(1, 1, 10.8715)
+transform = Transform3D(1, 0, 0, 0, 2.55802, 0, 0, 0, 1, -4.09722, 1.4645238, 0)
+size = Vector3(1, 1.3231201, 10.8715)
 
 [node name="speedBreaker" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=179823385]
 transform = Transform3D(-7.29339e-05, -4.8781, 0, 0.41788, -0.000851437, 0, 0, 0, 1.39042, 0, 0, 24.1159)
@@ -379,7 +379,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1000)
 shape = SubResource("WorldBoundaryShape3D_ahskd")
 
 [node name="Disc" parent="." unique_id=563750085 instance=ExtResource("6_h0i2b")]
-transform = Transform3D(0.9892588, 0, -0.1490868, 0, 1, 0, 0.1490868, 0, 0.9892588, 14.9441, -0.0354118, -20.2879)
+transform = Transform3D(0.98734033, 0, 0.16124418, 0, 1, 0, -0.16124418, 0, 0.98734033, 14.9441, -0.0354118, -20.2879)
 
 [node name="BobbingPlatform" parent="." unique_id=59272072 instance=ExtResource("7_6bw4t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.456, 0.429488, -21.611)
