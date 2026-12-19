@@ -1,0 +1,30 @@
+# Локальный кэш Godot 4, импортированные ресурсы и временные данные
+.godot/
+
+# Скомпилированные бинарные модули и плагины (при наличии C++ / GDExtension)
+*.os
+*.fs
+*.filt
+*.pck
+*.zip
+*.exe
+*.x86_64
+*.arm64
+*.app/
+
+# Временные файлы и логи редактора / экспорта
+*.translation
+.import/
+
+# Системные и редакторские файлы (Linux / macOS / Windows / IDE)
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
