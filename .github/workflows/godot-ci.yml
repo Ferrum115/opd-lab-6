@@ -5,7 +5,7 @@ on: # для каждой запушеной версии на main собира
     branches: [ main ]
 
 env:
-  env.GODOT_VERSION: 4.8
+  GODOT_VERSION: 4.8
 
 jobs:
   export-game:
