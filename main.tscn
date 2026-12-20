@@ -379,7 +379,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1000)
 shape = SubResource("WorldBoundaryShape3D_ahskd")
 
 [node name="Disc" parent="." unique_id=563750085 instance=ExtResource("6_h0i2b")]
-transform = Transform3D(0.98734033, 0, 0.16124418, 0, 1, 0, -0.16124418, 0, 0.98734033, 14.9441, -0.0354118, -20.2879)
+transform = Transform3D(-0.29607454, 0, -0.9556399, 0, 1, 0, 0.9556399, 0, -0.29607454, 14.9441, -0.0354118, -20.2879)
 
 [node name="BobbingPlatform" parent="." unique_id=59272072 instance=ExtResource("7_6bw4t")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.456, 0.429488, -21.611)
